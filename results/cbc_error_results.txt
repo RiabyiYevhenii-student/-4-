@@ -1,0 +1,5 @@
+Original:  b'AAAAAAAABBBBBBBBCCCCCCCC'
+Modified:  b'\x1f|\x17\xcc\xd1\xbe\xfb\x17CBBBBBBBCCCCCCCC'
+Block 1: 8 changed bytes
+Block 2: 1 changed bytes
+Block 3: 0 changed bytes

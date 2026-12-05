@@ -1,0 +1,11 @@
+Original: 85E813540F0AB405
+Modified: AD9DFD6C35DE8DEC
+Changed bits: 33 / 64
+Plaintext tests: 64
+Minimum 24
+Maximum 41
+Average 31.578125
+Key tests: 56
+Key minimum 21
+Key maximum 40
+Key average 31.875
